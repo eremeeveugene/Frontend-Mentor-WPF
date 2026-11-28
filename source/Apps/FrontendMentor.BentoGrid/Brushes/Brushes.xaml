@@ -1,0 +1,46 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:po="http://schemas.microsoft.com/winfx/2006/xaml/presentation/options"
+                    xmlns:resourceDictionaries="clr-namespace:FrontendMentor.Assets.ResourceDictionaries;assembly=FrontendMentor.Assets">
+
+    <ResourceDictionary.MergedDictionaries>
+        <resourceDictionaries:SharedResourceDictionary Source="pack://application:,,,/FrontendMentor.BentoGrid;component/Colors/Colors.xaml" />
+    </ResourceDictionary.MergedDictionaries>
+
+    <SolidColorBrush x:Key="BentoGridWindow.Background.Brush" po:Freeze="True" Color="{StaticResource Grey.50.Color}" />
+    <SolidColorBrush x:Key="BentoGridWindow.Foreground.Brush" po:Freeze="True" Color="{StaticResource Black.Color}" />
+
+    <SolidColorBrush x:Key="BentoGridView.CreatePostCard.Background.Brush" po:Freeze="True" Color="{StaticResource Yellow.100.Color}" />
+    <SolidColorBrush x:Key="BentoGridView.WriteContentCard.Background.Brush" po:Freeze="True" Color="{StaticResource Yellow.500.Color}" />
+    <SolidColorBrush x:Key="BentoGridView.SocialMediaCard.Background.Brush" po:Freeze="True" Color="{StaticResource Purple.500.Color}" />
+    <SolidColorBrush x:Key="BentoGridView.ManageAccountsCard.Background.Brush" po:Freeze="True" Color="{StaticResource White.Color}" />
+    <SolidColorBrush x:Key="BentoGridView.ConsistentScheduleCard.Background.Brush" po:Freeze="True" Color="{StaticResource Yellow.500.Color}" />
+    <SolidColorBrush x:Key="BentoGridView.ScheduleSocialMediaCard.Background.Brush" po:Freeze="True" Color="{StaticResource Purple.100.Color}" />
+    <SolidColorBrush x:Key="BentoGridView.AudienceGrowthCard.Background.Brush" po:Freeze="True" Color="{StaticResource White.Color}" />
+    <SolidColorBrush x:Key="BentoGridView.GrowFollowersCard.Background.Brush" po:Freeze="True" Color="{StaticResource Purple.500.Color}" />
+    <SolidColorBrush x:Key="BentoGridView.Heading.Foreground.Brush" po:Freeze="True" Color="{StaticResource Black.Color}" />
+    <SolidColorBrush x:Key="BentoGridView.InvertedHeading.Foreground.Brush" po:Freeze="True" Color="{StaticResource White.Color}" />
+    <SolidColorBrush x:Key="BentoGridView.Emphasis.Foreground.Brush" po:Freeze="True" Color="{StaticResource Purple.500.Color}" />
+    <SolidColorBrush x:Key="BentoGridView.Highlight.Foreground.Brush" po:Freeze="True" Color="{StaticResource Yellow.500.Color}" />
+
+    <SolidColorBrush x:Key="Illustration.Black.Brush" po:Freeze="True" Color="{StaticResource Black.Color}" />
+    <SolidColorBrush x:Key="Illustration.Green.100.Brush" po:Freeze="True" Color="{StaticResource Green.100.Color}" />
+    <SolidColorBrush x:Key="Illustration.Green.700.Brush" po:Freeze="True" Color="{StaticResource Green.700.Color}" />
+    <SolidColorBrush x:Key="Illustration.Grey.200.Brush" po:Freeze="True" Color="{StaticResource Grey.200.Color}" />
+    <SolidColorBrush x:Key="Illustration.Grey.500.Brush" po:Freeze="True" Color="{StaticResource Grey.500.Color}" />
+    <SolidColorBrush x:Key="Illustration.Grey.600.Brush" po:Freeze="True" Color="{StaticResource Grey.600.Color}" />
+    <SolidColorBrush x:Key="Illustration.Grey.900.Brush" po:Freeze="True" Color="{StaticResource Grey.900.Color}" />
+    <SolidColorBrush x:Key="Illustration.Navy.900.Brush" po:Freeze="True" Color="{StaticResource Navy.900.Color}" />
+    <SolidColorBrush x:Key="Illustration.Peach.100.Brush" po:Freeze="True" Color="{StaticResource Peach.100.Color}" />
+    <SolidColorBrush x:Key="Illustration.Peach.200.Brush" po:Freeze="True" Color="{StaticResource Peach.200.Color}" />
+    <SolidColorBrush x:Key="Illustration.Pink.50.Brush" po:Freeze="True" Color="{StaticResource Pink.50.Color}" />
+    <SolidColorBrush x:Key="Illustration.Pink.100.Brush" po:Freeze="True" Color="{StaticResource Pink.100.Color}" />
+    <SolidColorBrush x:Key="Illustration.Pink.500.Brush" po:Freeze="True" Color="{StaticResource Pink.500.Color}" />
+    <SolidColorBrush x:Key="Illustration.PureBlack.Brush" po:Freeze="True" Color="{StaticResource PureBlack.Color}" />
+    <SolidColorBrush x:Key="Illustration.Purple.50.Brush" po:Freeze="True" Color="{StaticResource Purple.50.Color}" />
+    <SolidColorBrush x:Key="Illustration.Purple.100.Brush" po:Freeze="True" Color="{StaticResource Purple.100.Color}" />
+    <SolidColorBrush x:Key="Illustration.Purple.500.Brush" po:Freeze="True" Color="{StaticResource Purple.500.Color}" />
+    <SolidColorBrush x:Key="Illustration.White.Brush" po:Freeze="True" Color="{StaticResource White.Color}" />
+    <SolidColorBrush x:Key="Illustration.Yellow.500.Brush" po:Freeze="True" Color="{StaticResource Yellow.500.Color}" />
+
+</ResourceDictionary>

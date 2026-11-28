@@ -1,5 +1,6 @@
 <Solution>
   <Folder Name="/Apps/">
+    <Project Path="Apps/FrontendMentor.BentoGrid/FrontendMentor.BentoGrid.csproj" />
     <Project Path="Apps/FrontendMentor.BlogPreviewCard/FrontendMentor.BlogPreviewCard.csproj" />
     <Project Path="Apps/FrontendMentor.GitHubUserSearchApp/FrontendMentor.GitHubUserSearchApp.csproj" />
     <Project Path="Apps/FrontendMentor.MortgageRepaymentCalculator/FrontendMentor.MortgageRepaymentCalculator.csproj" />

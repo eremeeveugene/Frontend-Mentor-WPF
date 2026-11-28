@@ -1,0 +1,12 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation">
+    <ResourceDictionary.MergedDictionaries>
+        <ResourceDictionary Source="AvatarsDrawing.xaml" />
+        <ResourceDictionary Source="ConsistentScheduleDrawing.xaml" />
+        <ResourceDictionary Source="CreatePostDrawing.xaml" />
+        <ResourceDictionary Source="GrowFollowersDrawing.xaml" />
+        <ResourceDictionary Source="ManageAccountsDrawing.xaml" />
+        <ResourceDictionary Source="ScheduleSocialMediaDrawing.xaml" />
+        <ResourceDictionary Source="StarsDrawing.xaml" />
+        <ResourceDictionary Source="WriteContentDrawing.xaml" />
+    </ResourceDictionary.MergedDictionaries>
+</ResourceDictionary>

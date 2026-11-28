@@ -334,6 +334,31 @@ https://www.frontendmentor.io/challenges/mortgage-repayment-calculator-Galx1LXK7
 
 </details>
 
+## Bento Grid
+
+https://www.frontendmentor.io/challenges/bento-grid-RMydElrlOj
+
+<details>
+    <summary><strong>Screenshots</strong></summary>
+  
+### Expected Result - Desktop
+
+![Expected Result - Desktop](docs/screenshots/bento-grid/expected/desktop.png)
+
+### Actual Result - Desktop (99.11% identical to the expected result)
+
+![Actual Result - Desktop](docs/screenshots/bento-grid/actual/desktop.png)
+
+### Expected Result - Tablet
+
+![Expected Result - Tablet](docs/screenshots/bento-grid/expected/tablet.png)
+
+### Actual Result - Tablet (99.03% identical to the expected result)
+
+![Actual Result - Tablet](docs/screenshots/bento-grid/actual/tablet.png)
+
+</details>
+
 ## License
 
 This project is licensed under a custom license. See the [LICENSE](LICENSE) file for details.

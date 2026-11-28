@@ -1,0 +1,81 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <ApplicationIcon>Properties\Icon.ico</ApplicationIcon>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="Fonts\DMSans\DMSans18pt-Regular.ttf" />
+    <None Remove="Fonts\DMSans\DMSans28pt-Medium.ttf" />
+    <None Remove="Fonts\DMSans\DMSans32pt-Medium.ttf" />
+    <None Remove="Fonts\DMSans\DMSans36pt-Medium.ttf" />
+    <None Remove="Fonts\DMSans\DMSans36pt-MediumItalic.ttf" />
+    <None Remove="Fonts\DMSans\DMSans40pt-Medium.ttf" />
+    <None Remove="Fonts\DMSans\DMSans40pt-MediumItalic.ttf" />
+    <None Remove="Images\Memojis\Memoji1.png" />
+    <None Remove="Images\Memojis\Memoji2.png" />
+    <None Remove="Images\Memojis\Memoji3.png" />
+    <None Remove="Images\Shadows\ConsistentScheduleShadow.png" />
+    <None Remove="Images\Shadows\ManageAccounts1Shadow.png" />
+    <None Remove="Images\Shadows\ManageAccounts2Shadow.png" />
+    <None Remove="Images\Shadows\WriteContentShadow.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="Properties\Icon.ico" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\FrontendMentor.Assets\FrontendMentor.Assets.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="Fonts\DMSans\DMSans18pt-Regular.ttf" />
+    <Resource Include="Fonts\DMSans\DMSans28pt-Medium.ttf" />
+    <Resource Include="Fonts\DMSans\DMSans32pt-Medium.ttf" />
+    <Resource Include="Fonts\DMSans\DMSans36pt-Medium.ttf" />
+    <Resource Include="Fonts\DMSans\DMSans36pt-MediumItalic.ttf" />
+    <Resource Include="Fonts\DMSans\DMSans40pt-Medium.ttf" />
+    <Resource Include="Fonts\DMSans\DMSans40pt-MediumItalic.ttf" />
+    <Resource Include="Images\Memojis\Memoji1.png" />
+    <Resource Include="Images\Memojis\Memoji2.png" />
+    <Resource Include="Images\Memojis\Memoji3.png" />
+    <Resource Include="Images\Shadows\ConsistentScheduleShadow.png" />
+    <Resource Include="Images\Shadows\ManageAccounts1Shadow.png" />
+    <Resource Include="Images\Shadows\ManageAccounts2Shadow.png" />
+    <Resource Include="Images\Shadows\WriteContentShadow.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Update="Properties\Resources.Designer.cs">
+      <DesignTime>True</DesignTime>
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Update="Properties\Resources.resx">
+      <Generator>PublicResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Update="Properties\Settings.Designer.cs">
+      <DesignTime>True</DesignTime>
+      <AutoGen>True</AutoGen>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+      <DependentUpon>Settings.settings</DependentUpon>
+    </Compile>
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Update="Properties\Settings.settings">
+      <Generator>PublicSettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+  </ItemGroup>
+
+</Project>
