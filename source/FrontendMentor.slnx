@@ -5,6 +5,7 @@
     <Project Path="Apps/FrontendMentor.GitHubUserSearchApp/FrontendMentor.GitHubUserSearchApp.csproj" />
     <Project Path="Apps/FrontendMentor.MortgageRepaymentCalculator/FrontendMentor.MortgageRepaymentCalculator.csproj" />
     <Project Path="Apps/FrontendMentor.OrderSummaryComponent/FrontendMentor.OrderSummaryComponent.csproj" />
+    <Project Path="Apps/FrontendMentor.ProfileCardComponent/FrontendMentor.ProfileCardComponent.csproj" />
     <Project Path="Apps/FrontendMentor.QrCodeComponent/FrontendMentor.QrCodeComponent.csproj" />
     <Project Path="Apps/FrontendMentor.ResultsSummaryComponent/FrontendMentor.ResultsSummaryComponent.csproj" />
     <Project Path="Apps/FrontendMentor.SocialLinksProfile/FrontendMentor.SocialLinksProfile.csproj" />

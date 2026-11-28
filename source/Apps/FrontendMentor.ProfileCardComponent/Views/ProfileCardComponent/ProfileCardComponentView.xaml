@@ -1,0 +1,116 @@
+﻿<views:ViewBase x:Class="FrontendMentor.ProfileCardComponent.Views.ProfileCardComponent.ProfileCardComponentView"
+                xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                xmlns:converters="clr-namespace:FrontendMentor.Assets.Converters;assembly=FrontendMentor.Assets"
+                xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+                xmlns:drawings="clr-namespace:FrontendMentor.Assets.Controls.Drawings;assembly=FrontendMentor.Assets"
+                xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+                xmlns:properties="clr-namespace:FrontendMentor.ProfileCardComponent.Properties"
+                xmlns:textBlocks="clr-namespace:FrontendMentor.Assets.Controls.TextBlocks;assembly=FrontendMentor.Assets"
+                xmlns:viewModels="clr-namespace:FrontendMentor.ProfileCardComponent.ViewModels.ProfileCardComponent"
+                xmlns:views="clr-namespace:FrontendMentor.Core.Views;assembly=FrontendMentor.Core"
+                d:DataContext="{d:DesignInstance viewModels:IProfileCardComponentViewModel}"
+                x:ClassModifier="internal"
+                mc:Ignorable="d">
+
+    <Grid x:Name="PageGrid" ClipToBounds="True">
+        <Canvas HorizontalAlignment="Center" VerticalAlignment="Center">
+            <drawings:DrawingPresenter Drawing="{StaticResource DesktopBackground.Drawing}" Visibility="{Binding ActualWidth, ElementName=PageGrid, Converter={converters:GreaterThanOrEqualParameterToVisibilityConverter}, ConverterParameter=1440}" />
+            <drawings:DrawingPresenter Drawing="{StaticResource TabletBackground.Drawing}" Visibility="{Binding ActualWidth, ElementName=PageGrid, Converter={converters:LessThanParameterToVisibilityConverter}, ConverterParameter=1440}" />
+        </Canvas>
+
+        <Grid Width="350"
+              Height="374"
+              HorizontalAlignment="Center"
+              VerticalAlignment="Center">
+            <Image Width="510"
+                   Height="534"
+                   Margin="-80,-30,-80,-130"
+                   Source="{StaticResource ProfileCardShadow.BitmapImage}" />
+
+            <Border Background="{StaticResource ProfileCardComponentView.CardBorder.Background.Brush}" CornerRadius="15">
+                <Grid>
+                    <drawings:DrawingPresenter HorizontalAlignment="Left"
+                                               VerticalAlignment="Top"
+                                               Drawing="{StaticResource CardPattern.Drawing}" />
+
+                    <StackPanel Margin="0,0,0,24" VerticalAlignment="Bottom">
+                        <Grid Width="96" Height="96">
+                            <Ellipse RenderOptions.BitmapScalingMode="HighQuality">
+                                <Ellipse.Fill>
+                                    <ImageBrush ImageSource="{StaticResource Victor.BitmapImage}" Stretch="UniformToFill" />
+                                </Ellipse.Fill>
+                            </Ellipse>
+                            <Ellipse Margin="-5"
+                                     Stroke="{StaticResource ProfileCardComponentView.AvatarEllipse.Stroke.Brush}"
+                                     StrokeThickness="5" />
+                        </Grid>
+
+                        <StackPanel Width="133" Margin="0,16,0,0">
+                            <StackPanel Orientation="Horizontal">
+                                <textBlocks:SpacedTextBlock Width="104"
+                                                            Foreground="{StaticResource ProfileCardComponentView.Value.Foreground.Brush}"
+                                                            Style="{StaticResource Preset1Bold.SpacedTextBlock.Style}"
+                                                            Text="{Binding Profile.Name}"
+                                                            TextAlignment="Center" />
+                                <textBlocks:SpacedTextBlock Width="21"
+                                                            Margin="8,0,0,0"
+                                                            Foreground="{StaticResource ProfileCardComponentView.Caption.Foreground.Brush}"
+                                                            Style="{StaticResource Preset1Regular.SpacedTextBlock.Style}"
+                                                            Text="{Binding Profile.Age}"
+                                                            TextAlignment="Center" />
+                            </StackPanel>
+                            <textBlocks:SpacedTextBlock Margin="0,8,0,0"
+                                                        Foreground="{StaticResource ProfileCardComponentView.Caption.Foreground.Brush}"
+                                                        Style="{StaticResource Preset2.SpacedTextBlock.Style}"
+                                                        Text="{Binding Profile.City}"
+                                                        TextAlignment="Center" />
+                        </StackPanel>
+
+                        <Rectangle Height="1"
+                                   Margin="0,24,0,0"
+                                   Fill="{StaticResource ProfileCardComponentView.Divider.Fill.Brush}" />
+
+                        <StackPanel Margin="0,24,0,0"
+                                    HorizontalAlignment="Center"
+                                    Orientation="Horizontal">
+                            <StackPanel Width="56">
+                                <textBlocks:SpacedTextBlock Foreground="{StaticResource ProfileCardComponentView.Value.Foreground.Brush}"
+                                                            Style="{StaticResource Preset1Bold.SpacedTextBlock.Style}"
+                                                            Text="{Binding Profile.Followers}"
+                                                            TextAlignment="Center" />
+                                <textBlocks:SpacedTextBlock Margin="0,8,0,0"
+                                                            Foreground="{StaticResource ProfileCardComponentView.Caption.Foreground.Brush}"
+                                                            Style="{StaticResource Preset3.SpacedTextBlock.Style}"
+                                                            Text="{x:Static properties:Resources.ProfileCardComponentView_FollowersLabelTextBlock_Text}"
+                                                            TextAlignment="Center" />
+                            </StackPanel>
+                            <StackPanel Width="44" Margin="56,0,0,0">
+                                <textBlocks:SpacedTextBlock Foreground="{StaticResource ProfileCardComponentView.Value.Foreground.Brush}"
+                                                            Style="{StaticResource Preset1Bold.SpacedTextBlock.Style}"
+                                                            Text="{Binding Profile.Likes}"
+                                                            TextAlignment="Center" />
+                                <textBlocks:SpacedTextBlock Margin="0,8,0,0"
+                                                            Foreground="{StaticResource ProfileCardComponentView.Caption.Foreground.Brush}"
+                                                            Style="{StaticResource Preset3.SpacedTextBlock.Style}"
+                                                            Text="{x:Static properties:Resources.ProfileCardComponentView_LikesLabelTextBlock_Text}"
+                                                            TextAlignment="Center" />
+                            </StackPanel>
+                            <StackPanel Width="40" Margin="56,0,0,0">
+                                <textBlocks:SpacedTextBlock Foreground="{StaticResource ProfileCardComponentView.Value.Foreground.Brush}"
+                                                            Style="{StaticResource Preset1Bold.SpacedTextBlock.Style}"
+                                                            Text="{Binding Profile.Photos}"
+                                                            TextAlignment="Center" />
+                                <textBlocks:SpacedTextBlock Margin="0,8,0,0"
+                                                            Foreground="{StaticResource ProfileCardComponentView.Caption.Foreground.Brush}"
+                                                            Style="{StaticResource Preset3.SpacedTextBlock.Style}"
+                                                            Text="{x:Static properties:Resources.ProfileCardComponentView_PhotosLabelTextBlock_Text}"
+                                                            TextAlignment="Center" />
+                            </StackPanel>
+                        </StackPanel>
+                    </StackPanel>
+                </Grid>
+            </Border>
+        </Grid>
+    </Grid>
+</views:ViewBase>

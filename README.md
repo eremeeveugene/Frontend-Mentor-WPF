@@ -359,6 +359,31 @@ https://www.frontendmentor.io/challenges/bento-grid-RMydElrlOj
 
 </details>
 
+## Profile Card Component
+
+https://www.frontendmentor.io/challenges/profile-card-component-cfArpWshJ
+
+<details>
+    <summary><strong>Screenshots</strong></summary>
+  
+### Expected Result - Desktop
+
+![Expected Result - Desktop](docs/screenshots/profile-card-component/expected/desktop.png)
+
+### Actual Result - Desktop (99.94% identical to the expected result)
+
+![Actual Result - Desktop](docs/screenshots/profile-card-component/actual/desktop.png)
+
+### Expected Result - Tablet
+
+![Expected Result - Tablet](docs/screenshots/profile-card-component/expected/tablet.png)
+
+### Actual Result - Tablet (99.88% identical to the expected result)
+
+![Actual Result - Tablet](docs/screenshots/profile-card-component/actual/tablet.png)
+
+</details>
+
 ## License
 
 This project is licensed under a custom license. See the [LICENSE](LICENSE) file for details.

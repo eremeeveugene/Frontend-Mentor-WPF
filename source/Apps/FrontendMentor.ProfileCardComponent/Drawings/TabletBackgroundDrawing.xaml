@@ -1,0 +1,33 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:po="http://schemas.microsoft.com/winfx/2006/xaml/presentation/options"
+                    xmlns:resourceDictionaries="clr-namespace:FrontendMentor.Assets.ResourceDictionaries;assembly=FrontendMentor.Assets">
+
+    <ResourceDictionary.MergedDictionaries>
+        <resourceDictionaries:SharedResourceDictionary Source="pack://application:,,,/FrontendMentor.ProfileCardComponent;component/Brushes/Brushes.xaml" />
+    </ResourceDictionary.MergedDictionaries>
+
+    <DrawingGroup x:Key="TabletBackground.Drawing" po:Freeze="True">
+        <DrawingGroup>
+            <DrawingGroup.Transform>
+                <RotateTransform Angle="-135" CenterX="-488.157" CenterY="-381" />
+            </DrawingGroup.Transform>
+            <GeometryDrawing Brush="{StaticResource ProfileCardComponentView.TopBackgroundEllipse.Brush}">
+                <GeometryDrawing.Geometry>
+                    <EllipseGeometry Center="-488.157,-381" RadiusX="489" RadiusY="488" />
+                </GeometryDrawing.Geometry>
+            </GeometryDrawing>
+        </DrawingGroup>
+        <DrawingGroup>
+            <DrawingGroup.Transform>
+                <MatrixTransform Matrix="0.707107,-0.707107,-0.707107,-0.707107,488.135893,1194.843539" />
+            </DrawingGroup.Transform>
+            <GeometryDrawing Brush="{StaticResource ProfileCardComponentView.BottomBackgroundEllipse.Brush}">
+                <GeometryDrawing.Geometry>
+                    <EllipseGeometry Center="489,488" RadiusX="489" RadiusY="488" />
+                </GeometryDrawing.Geometry>
+            </GeometryDrawing>
+        </DrawingGroup>
+    </DrawingGroup>
+
+</ResourceDictionary>

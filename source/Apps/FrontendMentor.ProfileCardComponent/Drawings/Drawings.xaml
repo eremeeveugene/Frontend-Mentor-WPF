@@ -1,0 +1,7 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation">
+    <ResourceDictionary.MergedDictionaries>
+        <ResourceDictionary Source="CardPatternDrawing.xaml" />
+        <ResourceDictionary Source="DesktopBackgroundDrawing.xaml" />
+        <ResourceDictionary Source="TabletBackgroundDrawing.xaml" />
+    </ResourceDictionary.MergedDictionaries>
+</ResourceDictionary>
