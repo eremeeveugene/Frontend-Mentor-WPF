@@ -1,0 +1,42 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:resourceDictionaries="clr-namespace:FrontendMentor.Assets.ResourceDictionaries;assembly=FrontendMentor.Assets"
+                    xmlns:textBlocks="clr-namespace:FrontendMentor.Assets.Controls.TextBlocks;assembly=FrontendMentor.Assets">
+
+    <ResourceDictionary.MergedDictionaries>
+        <resourceDictionaries:SharedResourceDictionary Source="pack://application:,,,/FrontendMentor.AgeCalculatorApp;component/Fonts/Fonts.xaml" />
+    </ResourceDictionary.MergedDictionaries>
+
+    <Style x:Key="Preset1.SpacedTextBlock.Style" TargetType="{x:Type textBlocks:SpacedTextBlock}">
+        <Setter Property="FontFamily" Value="{StaticResource Poppins.FontFamily}" />
+        <Setter Property="FontSize" Value="104" />
+        <Setter Property="FontStyle" Value="Italic" />
+        <Setter Property="FontWeight" Value="ExtraBold" />
+        <Setter Property="LetterSpacing" Value="-2" />
+        <Setter Property="LineHeight" Value="114" />
+    </Style>
+
+    <Style x:Key="Preset3.SpacedTextBlock.Style" TargetType="{x:Type textBlocks:SpacedTextBlock}">
+        <Setter Property="FontFamily" Value="{StaticResource Poppins.FontFamily}" />
+        <Setter Property="FontSize" Value="32" />
+        <Setter Property="FontWeight" Value="Bold" />
+        <Setter Property="LineHeight" Value="48" />
+    </Style>
+
+    <Style x:Key="Preset5Bold.SpacedTextBlock.Style" TargetType="{x:Type textBlocks:SpacedTextBlock}">
+        <Setter Property="FontFamily" Value="{StaticResource Poppins.FontFamily}" />
+        <Setter Property="FontSize" Value="14" />
+        <Setter Property="FontWeight" Value="Bold" />
+        <Setter Property="LetterSpacing" Value="5" />
+        <Setter Property="LineHeight" Value="21" />
+    </Style>
+
+    <Style x:Key="Preset5Italic.SpacedTextBlock.Style" TargetType="{x:Type textBlocks:SpacedTextBlock}">
+        <Setter Property="FontFamily" Value="{StaticResource Poppins.FontFamily}" />
+        <Setter Property="FontSize" Value="14" />
+        <Setter Property="FontStyle" Value="Italic" />
+        <Setter Property="FontWeight" Value="Normal" />
+        <Setter Property="LineHeight" Value="21" />
+    </Style>
+
+</ResourceDictionary>

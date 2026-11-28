@@ -75,6 +75,13 @@ public sealed class SpacedTextBlock : FrameworkElement
         new FrameworkPropertyMetadata(TextWrapping.NoWrap, FrameworkPropertyMetadataOptions.AffectsMeasure | FrameworkPropertyMetadataOptions.AffectsRender));
 
     /// <summary>
+    ///     Identifies the <see cref="RoundsWidthUp" /> dependency property.
+    /// </summary>
+    public static readonly DependencyProperty RoundsWidthUpProperty = DependencyProperty.Register(
+        nameof(RoundsWidthUp), typeof(bool), typeof(SpacedTextBlock),
+        new FrameworkPropertyMetadata(false, FrameworkPropertyMetadataOptions.AffectsMeasure));
+
+    /// <summary>
     ///     Identifies the <see cref="TextAlignment" /> dependency property.
     /// </summary>
     public static readonly DependencyProperty TextAlignmentProperty = Block.TextAlignmentProperty.AddOwner(typeof(SpacedTextBlock),
@@ -177,6 +184,17 @@ public sealed class SpacedTextBlock : FrameworkElement
     {
         get => (TextWrapping)GetValue(TextWrappingProperty);
         set => SetValue(TextWrappingProperty, value);
+    }
+
+    /// <summary>
+    ///     Gets or sets a value indicating whether the measured width is rounded up to a whole device-independent pixel,
+    ///     the way design tools size a text frame that hugs its text. Whatever is laid out after the text then starts
+    ///     where it starts in the design.
+    /// </summary>
+    public bool RoundsWidthUp
+    {
+        get => (bool)GetValue(RoundsWidthUpProperty);
+        set => SetValue(RoundsWidthUpProperty, value);
     }
 
     /// <summary>
@@ -352,6 +370,12 @@ public sealed class SpacedTextBlock : FrameworkElement
         {
             width = Math.Max(width, line.Width);
             height += line.Height;
+        }
+
+        if (RoundsWidthUp)
+        {
+            // The tolerance keeps a width that is whole up to rounding errors from growing by a pixel.
+            width = Math.Ceiling(width - WidthTolerance);
         }
 
         return new Size(width, height);

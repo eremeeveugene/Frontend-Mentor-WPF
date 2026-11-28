@@ -1,0 +1,72 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:po="http://schemas.microsoft.com/winfx/2006/xaml/presentation/options"
+                    xmlns:resourceDictionaries="clr-namespace:FrontendMentor.Assets.ResourceDictionaries;assembly=FrontendMentor.Assets">
+
+    <ResourceDictionary.MergedDictionaries>
+        <resourceDictionaries:SharedResourceDictionary Source="pack://application:,,,/FrontendMentor.AgeCalculatorApp;component/Colors/Colors.xaml" />
+    </ResourceDictionary.MergedDictionaries>
+
+    <!--#region AgeCalculatorAppWindow-->
+
+    <SolidColorBrush x:Key="AgeCalculatorAppWindow.Foreground.Brush"
+                     po:Freeze="True"
+                     Color="{StaticResource Black.Color}" />
+    <SolidColorBrush x:Key="AgeCalculatorAppWindow.Background.Brush"
+                     po:Freeze="True"
+                     Color="{StaticResource Grey.100.Color}" />
+
+    <!--#endregion-->
+
+    <!--#region AgeCalculatorAppView-->
+
+    <SolidColorBrush x:Key="AgeCalculatorAppView.CardBorder.Background.Brush"
+                     po:Freeze="True"
+                     Color="{StaticResource White.Color}" />
+    <SolidColorBrush x:Key="AgeCalculatorAppView.Divider.Fill.Brush"
+                     po:Freeze="True"
+                     Color="{StaticResource Grey.200.Color}" />
+    <SolidColorBrush x:Key="AgeCalculatorAppView.Value.Foreground.Brush"
+                     po:Freeze="True"
+                     Color="{StaticResource Purple.500.Color}" />
+    <SolidColorBrush x:Key="AgeCalculatorAppView.Unit.Foreground.Brush"
+                     po:Freeze="True"
+                     Color="{StaticResource Black.Color}" />
+
+    <!--#endregion-->
+
+    <!--#region DateField-->
+
+    <SolidColorBrush x:Key="DateField.Header.Foreground.Brush"
+                     po:Freeze="True"
+                     Color="{StaticResource Grey.500.Color}" />
+    <SolidColorBrush x:Key="DateField.Foreground.Brush"
+                     po:Freeze="True"
+                     Color="{StaticResource Black.Color}" />
+    <SolidColorBrush x:Key="DateField.BorderBrush.Brush"
+                     po:Freeze="True"
+                     Color="{StaticResource Grey.200.Color}" />
+    <SolidColorBrush x:Key="DateField.CaretBrush.Brush"
+                     po:Freeze="True"
+                     Color="{StaticResource Purple.500.Color}" />
+    <SolidColorBrush x:Key="DateField.Error.Brush"
+                     po:Freeze="True"
+                     Color="{StaticResource Red.400.Color}" />
+
+    <!--#endregion-->
+
+    <!--#region CalculateAgeButton-->
+
+    <SolidColorBrush x:Key="CalculateAgeButton.Background.Brush"
+                     po:Freeze="True"
+                     Color="{StaticResource Purple.500.Color}" />
+    <SolidColorBrush x:Key="CalculateAgeButton.MouseOver.Background.Brush"
+                     po:Freeze="True"
+                     Color="{StaticResource Black.Color}" />
+    <SolidColorBrush x:Key="CalculateAgeButton.Icon.Brush"
+                     po:Freeze="True"
+                     Color="{StaticResource White.Color}" />
+
+    <!--#endregion-->
+
+</ResourceDictionary>

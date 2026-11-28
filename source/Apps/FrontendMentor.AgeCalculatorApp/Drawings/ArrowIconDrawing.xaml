@@ -1,0 +1,18 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:po="http://schemas.microsoft.com/winfx/2006/xaml/presentation/options"
+                    xmlns:resourceDictionaries="clr-namespace:FrontendMentor.Assets.ResourceDictionaries;assembly=FrontendMentor.Assets">
+
+    <ResourceDictionary.MergedDictionaries>
+        <resourceDictionaries:SharedResourceDictionary Source="pack://application:,,,/FrontendMentor.AgeCalculatorApp;component/Brushes/Brushes.xaml" />
+    </ResourceDictionary.MergedDictionaries>
+
+    <DrawingGroup x:Key="ArrowIcon.Drawing" po:Freeze="True">
+        <GeometryDrawing Geometry="M0,22.0189 C7.3333,21.6859 22,25.6158 22,44 M22,44 V0 M44,22.0189 C36.6667,21.6859 22,25.6158 22,44">
+            <GeometryDrawing.Pen>
+                <Pen Brush="{StaticResource CalculateAgeButton.Icon.Brush}" Thickness="2" />
+            </GeometryDrawing.Pen>
+        </GeometryDrawing>
+    </DrawingGroup>
+
+</ResourceDictionary>

@@ -1,0 +1,37 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:resourceDictionaries="clr-namespace:FrontendMentor.Assets.ResourceDictionaries;assembly=FrontendMentor.Assets"
+                    xmlns:textBlocks="clr-namespace:FrontendMentor.Assets.Controls.TextBlocks;assembly=FrontendMentor.Assets">
+
+    <ResourceDictionary.MergedDictionaries>
+        <resourceDictionaries:SharedResourceDictionary Source="pack://application:,,,/FrontendMentor.AgeCalculatorApp;component/Brushes/Brushes.xaml" />
+        <resourceDictionaries:SharedResourceDictionary Source="pack://application:,,,/FrontendMentor.AgeCalculatorApp;component/Styles/Controls/Custom/TextBlocks/TextBlockStyles.xaml" />
+    </ResourceDictionary.MergedDictionaries>
+
+    <Style x:Key="AgeCalculatorAppView.Card.Border.Style" TargetType="{x:Type Border}">
+        <Setter Property="Background" Value="{StaticResource AgeCalculatorAppView.CardBorder.Background.Brush}" />
+        <Setter Property="CornerRadius" Value="24,24,200,24" />
+        <Setter Property="Padding" Value="56" />
+    </Style>
+
+    <Style x:Key="AgeCalculatorAppView.Divider.Rectangle.Style" TargetType="{x:Type Rectangle}">
+        <Setter Property="Fill" Value="{StaticResource AgeCalculatorAppView.Divider.Fill.Brush}" />
+        <Setter Property="Height" Value="1" />
+        <Setter Property="VerticalAlignment" Value="Center" />
+    </Style>
+
+    <Style x:Key="AgeCalculatorAppView.Value.SpacedTextBlock.Style"
+           BasedOn="{StaticResource Preset1.SpacedTextBlock.Style}"
+           TargetType="{x:Type textBlocks:SpacedTextBlock}">
+        <Setter Property="Foreground" Value="{StaticResource AgeCalculatorAppView.Value.Foreground.Brush}" />
+        <Setter Property="RoundsWidthUp" Value="True" />
+    </Style>
+
+    <Style x:Key="AgeCalculatorAppView.Unit.SpacedTextBlock.Style"
+           BasedOn="{StaticResource Preset1.SpacedTextBlock.Style}"
+           TargetType="{x:Type textBlocks:SpacedTextBlock}">
+        <Setter Property="Foreground" Value="{StaticResource AgeCalculatorAppView.Unit.Foreground.Brush}" />
+        <Setter Property="Margin" Value="8,0,0,0" />
+    </Style>
+
+</ResourceDictionary>

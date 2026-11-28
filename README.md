@@ -384,6 +384,95 @@ https://www.frontendmentor.io/challenges/profile-card-component-cfArpWshJ
 
 </details>
 
+## Age Calculator App
+
+https://www.frontendmentor.io/challenges/age-calculator-app-dF9DFFpj-Q
+
+<details>
+    <summary><strong>Screenshots</strong></summary>
+  
+### Expected Result - Desktop - Completed
+
+![Expected Result - Desktop - Completed](docs/screenshots/age-calculator-app/expected/desktop-completed.png)
+
+### Actual Result - Desktop - Completed (99.85% identical to the expected result)
+
+![Actual Result - Desktop - Completed](docs/screenshots/age-calculator-app/actual/desktop-completed.png)
+
+### Expected Result - Desktop - Empty
+
+![Expected Result - Desktop - Empty](docs/screenshots/age-calculator-app/expected/desktop-empty.png)
+
+### Actual Result - Desktop - Empty (99.88% identical to the expected result)
+
+![Actual Result - Desktop - Empty](docs/screenshots/age-calculator-app/actual/desktop-empty.png)
+
+### Expected Result - Desktop - Error - Empty
+
+![Expected Result - Desktop - Error - Empty](docs/screenshots/age-calculator-app/expected/desktop-error-empty.png)
+
+### Actual Result - Desktop - Error - Empty (99.86% identical to the expected result)
+
+![Actual Result - Desktop - Error - Empty](docs/screenshots/age-calculator-app/actual/desktop-error-empty.png)
+
+### Expected Result - Desktop - Error - Invalid
+
+![Expected Result - Desktop - Error - Invalid](docs/screenshots/age-calculator-app/expected/desktop-error-invalid.png)
+
+### Actual Result - Desktop - Error - Invalid (99.85% identical to the expected result)
+
+![Actual Result - Desktop - Error - Invalid](docs/screenshots/age-calculator-app/actual/desktop-error-invalid.png)
+
+### Expected Result - Desktop - Error - Whole Form
+
+![Expected Result - Desktop - Error - Whole Form](docs/screenshots/age-calculator-app/expected/desktop-error-whole-form.png)
+
+### Actual Result - Desktop - Error - Whole Form (99.85% identical to the expected result)
+
+![Actual Result - Desktop - Error - Whole Form](docs/screenshots/age-calculator-app/actual/desktop-error-whole-form.png)
+
+### Expected Result - Tablet - Completed
+
+![Expected Result - Tablet - Completed](docs/screenshots/age-calculator-app/expected/tablet-completed.png)
+
+### Actual Result - Tablet - Completed (99.72% identical to the expected result)
+
+![Actual Result - Tablet - Completed](docs/screenshots/age-calculator-app/actual/tablet-completed.png)
+
+### Expected Result - Tablet - Empty
+
+![Expected Result - Tablet - Empty](docs/screenshots/age-calculator-app/expected/tablet-empty.png)
+
+### Actual Result - Tablet - Empty (99.77% identical to the expected result)
+
+![Actual Result - Tablet - Empty](docs/screenshots/age-calculator-app/actual/tablet-empty.png)
+
+### Expected Result - Tablet - Error - Empty
+
+![Expected Result - Tablet - Error - Empty](docs/screenshots/age-calculator-app/expected/tablet-error-empty.png)
+
+### Actual Result - Tablet - Error - Empty (99.74% identical to the expected result)
+
+![Actual Result - Tablet - Error - Empty](docs/screenshots/age-calculator-app/actual/tablet-error-empty.png)
+
+### Expected Result - Tablet - Error - Invalid
+
+![Expected Result - Tablet - Error - Invalid](docs/screenshots/age-calculator-app/expected/tablet-error-invalid.png)
+
+### Actual Result - Tablet - Error - Invalid (99.72% identical to the expected result)
+
+![Actual Result - Tablet - Error - Invalid](docs/screenshots/age-calculator-app/actual/tablet-error-invalid.png)
+
+### Expected Result - Tablet - Error - Whole Form
+
+![Expected Result - Tablet - Error - Whole Form](docs/screenshots/age-calculator-app/expected/tablet-error-whole-form.png)
+
+### Actual Result - Tablet - Error - Whole Form (99.71% identical to the expected result)
+
+![Actual Result - Tablet - Error - Whole Form](docs/screenshots/age-calculator-app/actual/tablet-error-whole-form.png)
+
+</details>
+
 ## License
 
 This project is licensed under a custom license. See the [LICENSE](LICENSE) file for details.

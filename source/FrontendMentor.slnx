@@ -1,5 +1,6 @@
 <Solution>
   <Folder Name="/Apps/">
+    <Project Path="Apps/FrontendMentor.AgeCalculatorApp/FrontendMentor.AgeCalculatorApp.csproj" />
     <Project Path="Apps/FrontendMentor.BentoGrid/FrontendMentor.BentoGrid.csproj" />
     <Project Path="Apps/FrontendMentor.BlogPreviewCard/FrontendMentor.BlogPreviewCard.csproj" />
     <Project Path="Apps/FrontendMentor.GitHubUserSearchApp/FrontendMentor.GitHubUserSearchApp.csproj" />
@@ -12,6 +13,7 @@
     <Project Path="Apps/FrontendMentor.ThreeColumnPreviewCardComponent/FrontendMentor.ThreeColumnPreviewCardComponent.csproj" />
   </Folder>
   <Folder Name="/Tests/">
+    <Project Path="Tests/FrontendMentor.AgeCalculatorApp.Tests/FrontendMentor.AgeCalculatorApp.Tests.csproj" />
     <Project Path="Tests/FrontendMentor.Assets.Tests/FrontendMentor.Assets.Tests.csproj" />
     <Project Path="Tests/FrontendMentor.Core.Tests/FrontendMentor.Core.Tests.csproj" />
     <Project Path="Tests/FrontendMentor.GitHubUserSearchApp.Tests/FrontendMentor.GitHubUserSearchApp.Tests.csproj" />

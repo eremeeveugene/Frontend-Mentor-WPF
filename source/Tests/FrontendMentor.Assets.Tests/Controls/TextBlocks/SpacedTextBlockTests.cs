@@ -48,6 +48,20 @@ public sealed class SpacedTextBlockTests
     }
 
     [STATestMethod]
+    public void Measure_RoundsWidthUp_RoundsTheWidthUpToAWholePixel()
+    {
+        var natural = Measure(CreateTextBlock("Create and", -2), double.PositiveInfinity);
+        var textBlock = CreateTextBlock("Create and", -2);
+        textBlock.RoundsWidthUp = true;
+
+        var rounded = Measure(textBlock, double.PositiveInfinity);
+
+        Assert.AreNotEqual(Math.Floor(natural.Width), natural.Width, "The test needs a fractional natural width.");
+        Assert.AreEqual(Math.Ceiling(natural.Width), rounded.Width, Precision);
+        Assert.AreEqual(natural.Height, rounded.Height, Precision);
+    }
+
+    [STATestMethod]
     public void Measure_PositiveLetterSpacing_WrapsWordsThatWouldFitWithoutIt()
     {
         var naturalWidth = Measure(CreateTextBlock("Create and", 0), double.PositiveInfinity).Width;

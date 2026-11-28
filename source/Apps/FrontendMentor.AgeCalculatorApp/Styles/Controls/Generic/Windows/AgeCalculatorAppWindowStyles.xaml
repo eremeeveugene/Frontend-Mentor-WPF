@@ -1,0 +1,23 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:assetsWindows="clr-namespace:FrontendMentor.Assets.Controls.Windows;assembly=FrontendMentor.Assets"
+                    xmlns:properties="clr-namespace:FrontendMentor.AgeCalculatorApp.Properties"
+                    xmlns:resourceDictionaries="clr-namespace:FrontendMentor.Assets.ResourceDictionaries;assembly=FrontendMentor.Assets"
+                    xmlns:windows="clr-namespace:FrontendMentor.AgeCalculatorApp.Controls.Windows">
+
+    <ResourceDictionary.MergedDictionaries>
+        <resourceDictionaries:SharedResourceDictionary Source="pack://application:,,,/FrontendMentor.Assets;component/Styles/Controls/Generic/Windows/FrontendMentorWindowStyles.xaml" />
+        <resourceDictionaries:SharedResourceDictionary Source="pack://application:,,,/FrontendMentor.AgeCalculatorApp;component/Brushes/Brushes.xaml" />
+        <resourceDictionaries:SharedResourceDictionary Source="pack://application:,,,/FrontendMentor.AgeCalculatorApp;component/Fonts/Fonts.xaml" />
+    </ResourceDictionary.MergedDictionaries>
+
+    <Style BasedOn="{StaticResource {x:Type assetsWindows:FrontendMentorWindow}}" TargetType="{x:Type windows:AgeCalculatorAppWindow}">
+        <Setter Property="Background" Value="{StaticResource AgeCalculatorAppWindow.Background.Brush}" />
+        <Setter Property="FontFamily" Value="{StaticResource Poppins.FontFamily}" />
+        <Setter Property="Foreground" Value="{StaticResource AgeCalculatorAppWindow.Foreground.Brush}" />
+        <Setter Property="MinHeight" Value="960" />
+        <Setter Property="MinWidth" Value="768" />
+        <Setter Property="Title" Value="{x:Static properties:Resources.AgeCalculatorAppWindow_Title}" />
+    </Style>
+
+</ResourceDictionary>
